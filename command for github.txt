@@ -1,0 +1,5 @@
+git config --global user.name "GarimaHedaoo2000" // why ?git is installed in our system locally ... so we need to connect it globally with github , so that we can push our project to cloud there  or save in it... 
+
+git config --global user.email "hedaoogarima@gmail.com"
+
+git config --global --list
